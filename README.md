@@ -1,2 +1,2 @@
 # rofi-notes-repo
-A janky notes suite for i3wm made out of pure boredom.
+A janky notes suite for wm made out of pure boredom.
